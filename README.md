@@ -109,7 +109,7 @@ Pull requesty są mile widziane w przypadku:
   * 📄 Arkusz: [(Aplikacja mobilna)](2025/zima/INF.04-01-25.01-SD-Aplikacja_mobilna/inf_04_2025_01_01_SD.pdf)
   * 📝 Zasady oceniania: [(Zasady oceniania)](2025/zima/INF.04-01-25.01-SD-Aplikacja_mobilna/inf_04_2025_01_01_SD_zo.pdf)
   * 📦 Pliki (.zip): [(pliki1.zip)](2025/zima/INF.04-01-25.01-SD-Aplikacja_mobilna/pliki1.zip)
-  * 💻 Rozwiązanie: [link]
+  * 💻 Rozwiązanie: [Aplikacja konsolowa](2025/zima/INF.04-01-25.01-SD-Aplikacja_mobilna/konsolowa) | [Aplikacja mobilna](2025/zima/INF.04-01-25.01-SD-Aplikacja_mobilna/mobilna)
 
 * 🌐 **Aplikacja webowa** | INF.04 – Styczeń 01 2025
   * 📄 Arkusz: [(Aplikacja webowa)](2025/zima/INF.04-01-25.01-SG-Aplikacja_webowa_Kategorie_zdjęć/inf_04_2025_01_01_SG.pdf)
@@ -132,38 +132,38 @@ Pull requesty są mile widziane w przypadku:
   * 📄 Arkusz: [(Aplikacja mobilna)](2024/lato/INF.04-01-24.06-SD-Aplikacja_mobilna/inf_04_2024_06_01_SD.pdf)
   * 📝 Zasady oceniania: [(Zasady oceniania)](2024/lato/INF.04-01-24.06-SD-Aplikacja_mobilna/INF_04_2024_06_01_SD_zo.pdf)
   * 📦 Pliki (.zip): brak
-  * 💻 Rozwiązanie: [link]
+  * 💻 Rozwiązanie: [Aplikacja konsolowa](2024/lato/INF.04-01-24.06-SD-Aplikacja_mobilna/konsola) | [Aplikacja mobilna](2024/lato/INF.04-01-24.06-SD-Aplikacja_mobilna/mobilna)
 
 * 📱 **Aplikacja mobilna** | INF.04 – Czerwiec 01 2024
   * 📄 Arkusz: [(Aplikacja mobilna)](2024/lato/INF.04-01-24.06-SG-Aplikacja_mobilna_Gra_w_kości/inf_04_2024_06_01_SG_kolor.pdf)
   * 📝 Zasady oceniania: [(Zasady oceniania)](2024/lato/INF.04-01-24.06-SG-Aplikacja_mobilna_Gra_w_kości/inf_04_2024_06_01_SG_zo.pdf)
   * 📦 Pliki (.zip): [(pliki1.zip)](2024/lato/INF.04-01-24.06-SG-Aplikacja_mobilna_Gra_w_kości/pliki1.zip)
-  * 💻 Rozwiązanie: [link]
+  * 💻 Rozwiązanie: [Aplikacja konsolowa](2024/lato/INF.04-01-24.06-SG-Aplikacja_mobilna_Gra_w_kości/konsolowa) | [Aplikacja mobilna](2024/lato/INF.04-01-24.06-SG-Aplikacja_mobilna_Gra_w_kości/mobilna)
 
 * 🖥️ **Aplikacja desktopowa** | INF.04 – Czerwiec 02 2024
   * 📄 Arkusz: [(Aplikacja desktopowa)](2024/lato/INF.04-02-24.06-SG-Aplikacja_desktopowa_MojeDźwięki/inf_04_2024_06_02_SG_kolor.pdf)
   * 📝 Zasady oceniania: [(Zasady oceniania)](2024/lato/INF.04-02-24.06-SG-Aplikacja_desktopowa_MojeDźwięki/inf_04_2024_06_02_SG_zo.pdf)
   * 📦 Pliki (.zip): [(pliki2.zip)](2024/lato/INF.04-02-24.06-SG-Aplikacja_desktopowa_MojeDźwięki/pliki2.zip)
-  * 💻 Rozwiązanie: [link]
+  * 💻 Rozwiązanie: [Aplikacja konsolowa](2024/lato/INF.04-02-24.06-SG-Aplikacja_desktopowa_MojeDźwięki/konsolowa) | [Aplikacja desktopowa](2024/lato/INF.04-02-24.06-SG-Aplikacja_desktopowa_MojeDźwięki/desktopowa)
 
 #### Zima
 * 📱 **Aplikacja mobilna** | INF.04 – Styczeń 01 2024 (SD – sesja dodatkowa)
   * 📄 Arkusz: [(Aplikacja mobilna)](2024/zima/INF.04-01-24.01-SD-Aplikacja_mobilna/inf_04_2024_01_01_SD.pdf)
   * 📝 Zasady oceniania: [(Zasady oceniania)](2024/zima/INF.04-01-24.01-SD-Aplikacja_mobilna/INF_04_2024_01_01_SD_zo.pdf)
   * 📦 Pliki (.zip): brak
-  * 💻 Rozwiązanie: [link]
+  * 💻 Rozwiązanie: [Aplikacja konsolowa](2024/zima/INF.04-01-24.01-SD-Aplikacja_mobilna/konsola) | [Aplikacja mobilna](2024/zima/INF.04-01-24.01-SD-Aplikacja_mobilna/mobilna)
 
 * 🖥️ **Aplikacja desktopowa** | INF.04 – Styczeń 01 2024
   * 📄 Arkusz: [(Aplikacja desktopowa)](2024/zima/INF.04-01-24.01-SG-Aplikacja_desktopowa_Wprowadzenie_danych_do_paszportu/inf_04_2024_01_01_SG_kolor.pdf)
   * 📝 Zasady oceniania: [(Zasady oceniania)](2024/zima/INF.04-01-24.01-SG-Aplikacja_desktopowa_Wprowadzenie_danych_do_paszportu/inf_04_2024_01_01_SG_zo.pdf)
   * 📦 Pliki (.zip): [(materialy.7z)](2024/zima/INF.04-01-24.01-SG-Aplikacja_desktopowa_Wprowadzenie_danych_do_paszportu/materialy.7z)
-  * 💻 Rozwiązanie: [link]
+  * 💻 Rozwiązanie: [Aplikacja konsolowa](2024/zima/INF.04-01-24.01-SG-Aplikacja_desktopowa_Wprowadzenie_danych_do_paszportu/konsola) | [Aplikacja desktopowa](2024/zima/INF.04-01-24.01-SG-Aplikacja_desktopowa_Wprowadzenie_danych_do_paszportu/desktopowa)
 
 * 📱 **Aplikacja mobilna** | INF.04 – Styczeń 02 2024
   * 📄 Arkusz: [(Aplikacja mobilna)](2024/zima/INF.04-02-24.01-SG-Aplikacja_mobilna_Wizyta_u_weterynarza/inf_04_2024_01_02_SG_kolor.pdf)
   * 📝 Zasady oceniania: [(Zasady oceniania)](2024/zima/INF.04-02-24.01-SG-Aplikacja_mobilna_Wizyta_u_weterynarza/inf_04_2024_01_02_SG_zo.pdf)
   * 📦 Pliki (.zip): brak
-  * 💻 Rozwiązanie: [link]
+  * 💻 Rozwiązanie: [Aplikacja konsolowa](2024/zima/INF.04-02-24.01-SG-Aplikacja_mobilna_Wizyta_u_weterynarza/konsola) | [Aplikacja mobilna](2024/zima/INF.04-02-24.01-SG-Aplikacja_mobilna_Wizyta_u_weterynarza/mobilna)
 
 ---
 
@@ -180,13 +180,13 @@ Pull requesty są mile widziane w przypadku:
   * 📄 Arkusz: [(Aplikacja desktopowa)](2023/lato/INF.04-01-23.06-SG-Aplikacja_desktopowa_Nadaj_Przesyłkę/inf_04_2023_06_01_SG_kolor.pdf)
   * 📝 Zasady oceniania: [(Zasady oceniania)](2023/lato/INF.04-01-23.06-SG-Aplikacja_desktopowa_Nadaj_Przesyłkę/inf_04_2023_06_01_SG_zo.pdf)
   * 📦 Pliki (.zip): [(materialy.zip)](2023/lato/INF.04-01-23.06-SG-Aplikacja_desktopowa_Nadaj_Przesyłkę/materialy.zip)
-  * 💻 Rozwiązanie: [link]
+  * 💻 Rozwiązanie: [Aplikacja konsolowa](2023/lato/INF.04-01-23.06-SG-Aplikacja_desktopowa_Nadaj_Przesyłkę/konsola) | [Aplikacja desktopowa](2023/lato/INF.04-01-23.06-SG-Aplikacja_desktopowa_Nadaj_Przesyłkę/desktop)
 
 * 📱 **Aplikacja mobilna** | INF.04 – Czerwiec 02 2023
   * 📄 Arkusz: [(Aplikacja mobilna)](2023/lato/INF.04-02-23.06-SG-Aplikacja_mobilna_Właściwości_czcionki/inf_04_2023_06_02_SG_kolor.pdf)
   * 📝 Zasady oceniania: [(Zasady oceniania)](2023/lato/INF.04-02-23.06-SG-Aplikacja_mobilna_Właściwości_czcionki/inf_04_2023_06_02_SG_zo.pdf)
   * 📦 Pliki (.zip): brak
-  * 💻 Rozwiązanie: [link]
+  * 💻 Rozwiązanie: [Aplikacja konsolowa](2023/lato/INF.04-02-23.06-SG-Aplikacja_mobilna_Właściwości_czcionki/konsola) | [Aplikacja mobilna](2023/lato/INF.04-02-23.06-SG-Aplikacja_mobilna_Właściwości_czcionki/mobilna)
 
 * 🌐 **Aplikacja webowa** | INF.04 – Czerwiec 03 2023
   * 📄 Arkusz: [(Aplikacja webowa)](2023/lato/INF.04-03-23.06-SG-Aplikacja_web_Formularz_filmy/inf_04_2023_06_03_SG_kolor.pdf)
