@@ -60,49 +60,43 @@ Pull requesty są mile widziane w przypadku:
   * 📄 Arkusz: [(Aplikacja webowa)](2026/lato/INF.04-01-26.06-SG-Aplikacja_webowa/inf_04_2026_06_01_SG.pdf)
   * 📝 Zasady oceniania: [(Zasady oceniania)](2026/lato/INF.04-01-26.06-SG-Aplikacja_webowa/inf_04_2026_06_01_SG_zo.pdf)
   * 📦 Pliki (.zip): [(Web1.7z)](2026/lato/INF.04-01-26.06-SG-Aplikacja_webowa/Web1.7z)
-  * 💻 Rozwiązanie: [link]
+  * 💻 Rozwiązanie: [Aplikacja konsolowa](2026/lato/INF.04-01-26.06-SG-Aplikacja_webowa/konsolowa) | [Aplikacja webowa](2026/lato/INF.04-01-26.06-SG-Aplikacja_webowa/webowa)
 
 * 📱 **Aplikacja mobilna** | INF.04 – Czerwiec 02 2026
   * 📄 Arkusz: [(Aplikacja mobilna)](2026/lato/INF.04-02-26.06-SG-Aplikacja_mobilna/inf_04_2026_06_02_SG.pdf)
   * 📝 Zasady oceniania: [(Zasady oceniania)](2026/lato/INF.04-02-26.06-SG-Aplikacja_mobilna/INF_04_2026_06_02_SG_zo.pdf)
   * 📦 Pliki (.zip): brak
-  * 💻 Rozwiązanie: [link]
+  * 💻 Rozwiązanie: [Aplikacja konsolowa](2026/lato/INF.04-02-26.06-SG-Aplikacja_mobilna/konsolowa) | [Aplikacja mobilna](2026/lato/INF.04-02-26.06-SG-Aplikacja_mobilna/mobilna)
 
 #### Zima
 * 📱 **Aplikacja mobilna** | INF.04 – Styczeń 01 2026
   * 📄 Arkusz: [(Aplikacja mobilna)](2026/zima/INF.04-01-26.01-SG-Aplikacja_mobilna/inf_04_2026_01_01_SG.pdf)
   * 📝 Zasady oceniania: [(Zasady oceniania)](2026/zima/INF.04-01-26.01-SG-Aplikacja_mobilna/INF_04_2026_01_01_SG_zo.pdf)
   * 📦 Pliki (.zip): [(zad1.7z)](2026/zima/INF.04-01-26.01-SG-Aplikacja_mobilna/zad1.7z)
-  * 💻 Rozwiązanie: [link]
+  * 💻 Rozwiązanie: [Aplikacja konsolowa](2026/zima/INF.04-01-26.01-SG-Aplikacja_mobilna/konsolowa) | [Aplikacja mobilna](2026/zima/INF.04-01-26.01-SG-Aplikacja_mobilna/mobilna)
 
 * 📱 **Aplikacja mobilna** | INF.04 – Styczeń 02 2026
   * 📄 Arkusz: [(Aplikacja mobilna)](2026/zima/INF.04-02-26.01-SG-Aplikacja_mobilna/inf_04_2026_01_02_SG.pdf)
   * 📝 Zasady oceniania: [(Zasady oceniania)](2026/zima/INF.04-02-26.01-SG-Aplikacja_mobilna/INF_04_2026_01_02_SG_zo.pdf)
   * 📦 Pliki (.zip): [(zad2.7z)](2026/zima/INF.04-02-26.01-SG-Aplikacja_mobilna/zad2.7z)
-  * 💻 Rozwiązanie: [link]
+  * 💻 Rozwiązanie: [Aplikacja konsolowa](2026/zima/INF.04-02-26.01-SG-Aplikacja_mobilna/konsolowa) | [Aplikacja mobilna](2026/zima/INF.04-02-26.01-SG-Aplikacja_mobilna/mobilna)
 
 ---
 
 ### 🗓️ 2025
 
 #### Lato
-* 📱 **Aplikacja mobilna** | INF.04 – Czerwiec 01 2025 (SD – sesja dodatkowa)
-  * 📄 Arkusz: [(Aplikacja mobilna)](2025/lato/INF.04-01-25.06-SD-Aplikacja_mobilna/inf_04_2025_06_01_SD.pdf)
-  * 📝 Zasady oceniania: [(Zasady oceniania)](2025/lato/INF.04-01-25.06-SD-Aplikacja_mobilna/INF_04_2025_06_01_SD_zo.pdf)
-  * 📦 Pliki (.zip): [(pliki4.zip)](2025/lato/INF.04-01-25.06-SD-Aplikacja_mobilna/pliki4.zip)
-  * 💻 Rozwiązanie: [link]
-
 * 🖥️ **Aplikacja desktopowa** | INF.04 – Czerwiec 01 2025
   * 📄 Arkusz: [(Aplikacja desktopowa)](2025/lato/INF.04-01-25.06-SG-Aplikacja_desktopowa_Wybieranie_kolorów_z_palety_RGB/inf_04_2025_06_01_SG_kolor.pdf)
   * 📝 Zasady oceniania: [(Zasady oceniania)](2025/lato/INF.04-01-25.06-SG-Aplikacja_desktopowa_Wybieranie_kolorów_z_palety_RGB/inf_04_2025_06_01_SG_zo.pdf)
   * 📦 Pliki (.zip): brak
-  * 💻 Rozwiązanie: [link]
+  * 💻 Rozwiązanie: [Aplikacja konsolowa](2025/lato/INF.04-01-25.06-SG-Aplikacja_desktopowa_Wybieranie_kolorów_z_palety_RGB/konsolowa) | [Aplikacja desktopowa](2025/lato/INF.04-01-25.06-SG-Aplikacja_desktopowa_Wybieranie_kolorów_z_palety_RGB/desktopowa)
 
 * 🖥️ **Aplikacja desktopowa** | INF.04 – Czerwiec 02 2025
   * 📄 Arkusz: [(Aplikacja desktopowa)](2025/lato/INF.04-02-25.06-SG-Aplikacja_desktopowa_Szyfrowanie/inf_04_2025_06_02_SG_kolor.pdf)
   * 📝 Zasady oceniania: [(Zasady oceniania)](2025/lato/INF.04-02-25.06-SG-Aplikacja_desktopowa_Szyfrowanie/inf_04_2025_06_02_SG_zo.pdf)
   * 📦 Pliki (.zip): brak
-  * 💻 Rozwiązanie: [link]
+  * 💻 Rozwiązanie: [Aplikacja konsolowa](2025/lato/INF.04-02-25.06-SG-Aplikacja_desktopowa_Szyfrowanie/konsolowa) | [Aplikacja desktopowa](2025/lato/INF.04-02-25.06-SG-Aplikacja_desktopowa_Szyfrowanie/desktopowa)
 
 #### Zima
 * 📱 **Aplikacja mobilna** | INF.04 – Styczeń 01 2025 (SD – sesja dodatkowa)
@@ -115,13 +109,13 @@ Pull requesty są mile widziane w przypadku:
   * 📄 Arkusz: [(Aplikacja webowa)](2025/zima/INF.04-01-25.01-SG-Aplikacja_webowa_Kategorie_zdjęć/inf_04_2025_01_01_SG.pdf)
   * 📝 Zasady oceniania: [(Zasady oceniania)](2025/zima/INF.04-01-25.01-SG-Aplikacja_webowa_Kategorie_zdjęć/inf_04_2025_01_01_SG_zo.pdf)
   * 📦 Pliki (.zip): [(pliki3.zip)](2025/zima/INF.04-01-25.01-SG-Aplikacja_webowa_Kategorie_zdjęć/pliki3.zip)
-  * 💻 Rozwiązanie: [Konsola](2025/zima/INF.04-01-25.01-SG-Aplikacja_webowa_Kategorie_zdjęć/aplikacja_konsolowa) | [Web](2025/zima/INF.04-01-25.01-SG-Aplikacja_webowa_Kategorie_zdjęć/aplikacja_webowa)
+  * 💻 Rozwiązanie: [Aplikacja konsolowa](2025/zima/INF.04-01-25.01-SG-Aplikacja_webowa_Kategorie_zdjęć/konsolowa) | [Aplikacja webowa](2025/zima/INF.04-01-25.01-SG-Aplikacja_webowa_Kategorie_zdjęć/webowa)
 
 * 📱 **Aplikacja mobilna** | INF.04 – Styczeń 02 2025
   * 📄 Arkusz: [(Aplikacja mobilna)](2025/zima/INF.04-02-25.01-SG-Aplikacja_mobilna_Urządzenia_domowe/inf_04_2025_01_02_SG.pdf)
   * 📝 Zasady oceniania: [(Zasady oceniania)](2025/zima/INF.04-02-25.01-SG-Aplikacja_mobilna_Urządzenia_domowe/inf_04_2025_01_02_SG_zo.pdf)
   * 📦 Pliki (.zip): [(pliki4.zip)](2025/zima/INF.04-02-25.01-SG-Aplikacja_mobilna_Urządzenia_domowe/pliki4.zip)
-  * 💻 Rozwiązanie: [link]
+  * 💻 Rozwiązanie: [Aplikacja konsolowa](2025/zima/INF.04-02-25.01-SG-Aplikacja_mobilna_Urządzenia_domowe/konsolowa) | [Aplikacja mobilna](2025/zima/INF.04-02-25.01-SG-Aplikacja_mobilna_Urządzenia_domowe/mobilna)
 
 ---
 
